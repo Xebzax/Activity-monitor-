@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Activity Monitor — mngti apple ke</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--primary:#0B5FFF;--muted:#6B7280;--dark:#111827;--bg:#F5F6FA;--border:#e5e7eb}
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:var(--bg);font-family:Inter;color:var(--dark)}
+.header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;background:#fff;border-bottom:1px solid var(--border)}
+.brand{display:flex;align-items:center;gap:12px}
+.logo-mark{width:36px;height:48px;background:var(--dark);border-radius:8px}
+.layout{display:flex;max-width:1200px;margin:28px auto;padding:0 20px;gap:24px}
+.sidebar{width:260px;padding:18px;background:#fff;border:1px solid var(--border);border-radius:10px;height:fit-content}
+.content{flex:1}
+.page-title{font-family:Poppins;font-size:20px;margin-bottom:12px}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--border);padding:14px;border-radius:10px;text-align:center}
+.kpi h3{margin:0;font-size:20px}
+.feed{background:#fff;border:1px solid var(--border);border-radius:10px;padding:14px}
+.running{margin-top:12px;background:#fff;border:1px solid var(--border);border-radius:10px;padding:14px}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:12px;border-bottom:1px solid #f3f4f6;text-align:left}
+.btn{padding:8px 12px;background:var(--primary);color:#fff;border-radius:8px;border:none}
+@media(max-width:900px){.sidebar{display:none}}
+</style>
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><div class="logo-mark" aria-hidden="true"></div><div class="wordmark" style="font-family:Poppins;font-weight:600">mngti <span style="color:var(--primary)">apple</span> <span style="color:var(--muted)">ke</span></div></div>
+    <div class="profile small">Admin</div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <nav><a href="#">Overview</a><a href="#" style="font-weight:600;color:var(--primary)">System Tools</a></nav>
+    </aside>
+
+    <main class="content">
+      <div class="page-title">Activity Monitor</div>
+
+      <div class="kpi-grid">
+        <div class="kpi"><h3>CPU 18%</h3><div class="small">Load average 0.68</div></div>
+        <div class="kpi"><h3>RAM 42%</h3><div class="small">3.1GB / 8GB</div></div>
+        <div class="kpi"><h3>Disk 55%</h3><div class="small">120GB / 256GB</div></div>
+        <div class="kpi"><h3>Tasks 4</h3><div class="small">Background jobs</div></div>
+      </div>
+
+      <div class="feed">
+        <strong>Recent Activities</strong>
+        <div style="margin-top:10px">
+          <div style="padding:10px;border-bottom:1px solid #f3f4f6">2025-01-19 10:22 — System backup executed</div>
+          <div style="padding:10px;border-bottom:1px solid #f3f4f6">2025-01-19 09:58 — Admin updated product iPhone 12</div>
+        </div>
+      </div>
+
+      <div class="running">
+        <strong>Running Tasks</strong>
+        <table class="table" style="margin-top:10px">
+          <thead><tr><th>Task</th><th>Status</th><th>Duration</th><th></th></tr></thead>
+          <tbody>
+            <tr><td>Order sync</td><td>Running</td><td>00:12:34</td><td><button class="btn">Stop</button></td></tr>
+            <tr><td>Image resize</td><td>Completed</td><td>00:00:45</td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
